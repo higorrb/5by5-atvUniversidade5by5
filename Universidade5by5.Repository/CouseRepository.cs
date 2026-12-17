@@ -26,7 +26,7 @@ namespace Universidade5by5.Repository
 
                 SqlCommand command = new SqlCommand(query, Connection);
 
-                command.Parameters.AddWithValue("@Sigla", course.SubjectCode);
+                command.Parameters.AddWithValue("@Sigla", course.Code);
                 command.Parameters.AddWithValue("@Nome", course.Name);
                 command.Parameters.AddWithValue("@Ementa", course.Syllabus);
                 command.Parameters.AddWithValue("@CargaHoraria", course.CourseHours);
@@ -134,7 +134,7 @@ namespace Universidade5by5.Repository
 
                 SqlCommand command = new SqlCommand(query, Connection);
 
-                command.Parameters.AddWithValue("@Sigla", course.SubjectCode);
+                command.Parameters.AddWithValue("@Sigla", course.Code);
                 command.Parameters.AddWithValue("@Nome", course.Name);
                 command.Parameters.AddWithValue("@Ementa", course.Syllabus);
                 command.Parameters.AddWithValue("@CargaHoraria", course.CourseHours);
