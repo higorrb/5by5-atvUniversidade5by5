@@ -30,3 +30,30 @@ StudentRepository studentRepository = new StudentRepository();
 //DELETAR ALUNO
 //if (studentRepository.DeleteStudent(55555))
 //    Console.WriteLine("ALUNO EXCLUIDO");
+
+CourseRepository courseRepository = new CourseRepository();
+
+// INSERIR DISCIPLINA
+//var c = new Course("CA", "Ciencias Ambientais", "Conceitos CA", 30);
+//courseRepository.InsertCourse(c);
+
+// IMPRIMIR TODAS AS DISCIPLINAS
+//var courses = courseRepository.GetAllCourses();
+//foreach (var course in courses)
+//{
+//    Console.WriteLine(course);
+//}
+
+// IMPRIMIR DISCIPLINA PELA SIGLA
+//var course = courseRepository.GetCourse("AL");
+//Console.WriteLine(course);
+
+//ALTERAR DISCIPLINA
+//var c = new Course("AL", "Algoritmos",
+//    "att ementa", 100);
+//if (courseRepository.UpdateCourse(c))
+//    Console.WriteLine("DISCIPLINA ALTERADA");
+
+// DELETAR DISCIPLINA
+//if (courseRepository.DeleteCourse("AL"))
+//    Console.WriteLine("DISCIPLINA EXCLUIDA");

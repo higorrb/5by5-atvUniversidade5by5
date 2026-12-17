@@ -10,7 +10,7 @@ namespace Universidade5by5.Repository
 
         public StudentRepository()
         {
-            Connection = ConnectionDB.CreatreConnection();
+            Connection = ConnectionDB.CreateConnection();
         }
 
         public bool InsertStudent(Student student)
