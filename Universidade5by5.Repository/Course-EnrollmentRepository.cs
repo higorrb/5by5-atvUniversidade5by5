@@ -182,5 +182,60 @@ namespace Universidade5by5.Repository
             command.ExecuteNonQuery();
        
         }
+
+        public List<Course_Enrollment> GetAllCourse_Enrollment()
+        {
+            List<Course_Enrollment> course_enrollments = new List<Course_Enrollment>();
+
+            try
+            {
+                Connection.Open();
+
+                string query = "SELECT ID, FK_DISCIPLINA, FK_MATRICULA, NOTA1, NOTA2, SUB, FALTAS, MEDIA_FINAL, SITUACAO " +
+                               "FROM DISCIPLINA_MATRICULA";
+
+                SqlCommand command = new SqlCommand(query, Connection);
+
+                SqlDataReader reader = command.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    int id = reader.GetInt32(0);
+                    string courseCode = reader.GetString(1);
+                    int enrollmentID = reader.GetInt32(2);
+                    decimal grade1 = reader.GetDecimal(3);
+                    decimal grade2 = reader.GetDecimal(4);
+                    decimal replacementGrade = reader.GetDecimal(5);
+                    int absences = reader.GetInt32(6);
+                    decimal finalAverage = reader.GetDecimal(7);
+                    string situation = reader.GetString(8);
+              
+
+                    Course_Enrollment course_enrollment = new Course_Enrollment(
+                        id,
+                        absences,
+                        grade1,
+                        grade2,
+                        replacementGrade,
+                        finalAverage,
+                        situation,
+                        enrollmentID,
+                        courseCode
+                    );
+
+                    course_enrollments.Add(course_enrollment);
+                }
+            }
+            catch (SqlException ex)
+            {
+                Console.WriteLine(ex.Message);
+            }
+            finally
+            {
+                Connection.Close();
+            }
+
+            return course_enrollments;
+        }
     }
 }

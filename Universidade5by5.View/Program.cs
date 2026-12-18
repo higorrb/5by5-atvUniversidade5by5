@@ -92,32 +92,39 @@ EnrollmentRepository enrollmentRepository = new EnrollmentRepository();
 Course_EnrollmentRepository course_enrollmentRepository = new Course_EnrollmentRepository();
 
 //INSERIR MATRICULA
-var dm = new Course_Enrollment(3, "AL");
+//var dm = new Course_Enrollment(3, "AL");
 //course_enrollmentRepository.InsertCourse_Enrollment(dm);
 
 //PEGA O ID Q VC QUER ATT
-dm.ID = 3;
+//dm.ID = 3;
 
 //ATUALIZAR NOTA1
-dm.Grade1 = 8.5m;
+//dm.Grade1 = 8.5m;
 
-if (course_enrollmentRepository.UpdateGrade1(dm))
-    Console.WriteLine("NOTA 1 ATUALIZADA");
+//if (course_enrollmentRepository.UpdateGrade1(dm))
+//    Console.WriteLine("NOTA 1 ATUALIZADA");
 
 //ATUALIZAR NOTA2
-dm.Grade2 = 7;
+//dm.Grade2 = 7;
 
-if (course_enrollmentRepository.UpdateGrade2(dm))
-    Console.WriteLine("NOTA 2 ATUALIZADA");
+//if (course_enrollmentRepository.UpdateGrade2(dm))
+//    Console.WriteLine("NOTA 2 ATUALIZADA");
 
 // ATUALIZAR NOTA SUBSTITUTIVA
-dm.ReplacementGrade = 9.0m;
+//dm.ReplacementGrade = 9.0m;
 
-if (course_enrollmentRepository.UpdateReplacementGrade(dm))
-    Console.WriteLine("NOTA SUBSTITUTIVA ATUALIZADA");
+//if (course_enrollmentRepository.UpdateReplacementGrade(dm))
+//    Console.WriteLine("NOTA SUBSTITUTIVA ATUALIZADA");
 
 //ATUALIZAR FALTAS
-dm.Absences = 2;
+//dm.Absences = 2;
 
-if (course_enrollmentRepository.UpdateAbsences(dm))
-    Console.WriteLine("FALTAS ATUALIZADAS");
+//if (course_enrollmentRepository.UpdateAbsences(dm))
+//    Console.WriteLine("FALTAS ATUALIZADAS");
+
+// IMPRIMIR TODAS AS DISCIPLINA-MATRICULA
+//var course_enrollment = course_enrollmentRepository.GetAllCourse_Enrollment();
+//foreach (var ce in course_enrollment)
+//{
+//    Console.WriteLine(ce);
+//}

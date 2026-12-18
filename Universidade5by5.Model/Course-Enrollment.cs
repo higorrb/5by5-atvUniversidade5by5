@@ -30,5 +30,18 @@
             EnrollmentID = enrollmentID;
             Code = code;
         }
+
+        public override string ToString()
+        {
+            return $"ID: {ID}\n" +
+                   $"Código da disciplina: {Code}\n" +
+                   $"Matrícula: {EnrollmentID}\n" +
+                   $"Faltas: {Absences}\n" +
+                   $"Nota 1: {Grade1}\n" +
+                   $"Nota 2: {Grade2}\n" +
+                   $"Nota substitutiva: {ReplacementGrade}\n" +
+                   $"Média final: {FinalAverage}\n" +
+                   $"Situação: {Situation}";
+        }
     }
 }
